@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mujeeb Basha M | Student Portfolio</title>
+
+  <style>
+
+    /* ===== Global Styling ===== */
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body { font-family: Arial, sans-serif; background: skyblue; color: #333; }
+
+    header { background:brown; color: #fff; padding: 30px; text-align: right; }
+
+    nav a { color:whitesmoke; margin:20px; text-decoration:black; font-weight: bold;
+
+    }
+
+    nav a:hover { text-decoration:underline; }
+
+    section { padding: 50px; text-align: center; }
+
+    
+
+    /* ===== About Section ===== */
+
+    #about img {
+
+      width: 150px; height: 150px; border-radius: 50%;
+
+      border: 3px solid white; margin-bottom: 15px;
+
+      text-align: center;
+
+    }
+
+    #about h2 { margin: 10px; }
+
+    
+
+    /* ===== Skills ===== */
+
+    #skills ul { list-style: none; margin-top: 20px; }
+
+    #skills li {
+
+      display: inline-block; margin: 10px; padding: 10px 20px;
+
+      background:maroon; color: white; border-radius: 20px;
+
+    }
+
+    
+
+    /* ===== Projects ===== */
+
+    .project {
+
+      border: 1px solid black; border-radius: 10px;
+
+      padding: 20px; margin: 20px auto; max-width: 500px;
+
+      background: whitesmoke; box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+    }
+
+    
+
+    /* ===== Contact ===== */
+
+    #contact a { color:red; text-decoration: none; }
+
+    #contact a:hover { text-decoration: underline; }
+
+    
+
+    /* ===== Footer ===== */
+
+    footer { background:black; color:seashell; text-align: center; padding: 15px; margin-top: 30px; }
+
+    
+
+    /* ===== Animation ===== */
+
+    .fade-in { opacity: 0; transform: translateY(20px); transition: all 1s; }
+
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ===== Header ===== -->
+
+  <header>
+
+    <h1>Mujeeb Basha M</h1>
+
+<p>Student |Interior Design</p>
+
+    <nav>
+
+         <a href="#about">About</a>
+
+         <a href="#skills">Skills</a>
+
+         <a href="#projects">Projects</a>
+
+         <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- ===== About ===== -->
+
+  <section id="about" class="fade-in">
+
+    <img src="https://i.postimg.cc/nVybMDbq/Whats-App-Image-2025-09-02-at-9-33-19-AM.jpg" alt="Mujeeb Basha">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I am Mujeeb Basha M</p> I am an enthusiastic Interior Design student with a strong passion for creating functional, aesthetic, and innovative spaces. 
+
+    <p>My interest lies in blending creativity with practicality to design interiors that enhance everyday living.</p> 
+
+    <p></p>I enjoy exploring design concepts, materials, color schemes, and spatial planning to deliver environments that reflect both comfort and style.</p>
+
+  </section>
+
+  <!-- ===== Skills ===== -->
+
+  <section id="skills" class="fade-in">
+
+    <h2>My Skills</h2>
+
+    <ul>
+
+      <li>HTML & CSS</li>
+
+      <li>JavaScript</li>
+
+      <li>Python</li>
+
+      <li>C Programming</li>
+
+      <li>Problem Solving</li>
+
+    </ul>
+
+  </section>
+
+  <!-- ===== Projects ===== -->
+
+  <section id="projects" class="fade-in">
+
+    <h2>My Projects</h2>
+
+    <div class="project">
+
+      <img src="https://postimage.me/images/2025/09/05/WhatsApp-Image-2025-09-05-at-08.45.44_f28499be.jpg" alt="" height="150" width="170">
+
+      <img src="https://i.postimg.cc/cHVPJ3rd/Whats-App-Image-2025-09-05-at-8-37-20-AM.jpg" alt="" height="150" width="200">
+
+       <img src="https://i.postimg.cc/L4N07z6G/Whats-App-Image-2025-09-05-at-8-37-19-AM.jpg" alt="" height="150" width="200">
+
+    <div class="project">
+
+      <img src="https://i.postimg.cc/nrn7tRp7/Whats-App-Image-2025-09-05-at-8-47-25-AM-2.jpg" alt="" height="150" width="200">
+
+      <img src="https://i.postimg.cc/05t1mzFd/Whats-App-Image-2025-09-05-at-8-46-14-AM.jpg"" alt="" height="150" width="170">
+
+  </section>
+
+  <!-- ===== Contact ===== -->
+
+  <section id="contact" class="fade-in">
+
+    <h2>Contact Me</h2>
+
+    <p>Email: <a href="mailto:mujeebcs023@email.com">mujeebcs023@email.com</a></p>
+
+    <p>LinkedIn: <a href="#">linkedin.com/in/mujeebasha.m</a></p>
+
+  </section>
+
+  <!-- ===== Footer ===== -->
+
+  <footer>
+
+    <p>© 2025 Mujeeb Basha M | All Rights Reserved</p>
+
+  </footer>
+
+  <!-- ===== JavaScript for Animation ===== -->
+
+  <script>
+
+    const sections = document.querySelectorAll('.fade-in');
+
+    window.addEventListener('scroll', () => {
+
+      sections.forEach(sec => {
+
+        const position = sec.getBoundingClientRect().top;
+
+        if(position < window.innerHeight - 100) {
+
+          sec.classList.add('visible');
+
+        }
+
+      });
+
+    });
+
+  </script>
+
+</body>
+
+</html
